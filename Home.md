@@ -1,5 +1,8 @@
 ![Docentric Copilot](https://raw.githubusercontent.com/SergeyGer/Docentric-Copilot/main/docs/assets/social-preview.png)
 
+> **Live demo:** [https://docentric-copilot-bqpx8652tmmliwk9c2d5rq.streamlit.app](https://docentric-copilot-bqpx8652tmmliwk9c2d5rq.streamlit.app) — click through the full pipeline without an API key.
+
+
 # Welcome to the Docentric Copilot Wiki
 
 **Schema-aware template engineering for enterprise documents.**

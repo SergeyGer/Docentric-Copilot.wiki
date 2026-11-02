@@ -143,3 +143,8 @@ environment only; they are never written to logs, the database or the browser.
 | Browser shows a network error | API not running or CORS mismatch | start the API; align `DC_CORS_ORIGINS` with the web origin |
 | `target_unsupported` | Asked for `docentric-ax` | expected: the AX adapter is gated, see [Docentric AX Compatibility](Docentric-AX-Compatibility) |
 | `SSL`/proxy issues with npm | Corporate proxy | configure `npm config set proxy` / `https-proxy` |
+
+## Live demo
+
+No installation required: open [https://docentric-copilot-bqpx8652tmmliwk9c2d5rq.streamlit.app](https://docentric-copilot-bqpx8652tmmliwk9c2d5rq.streamlit.app) and pick a bundled package.
+The demo runs on the deterministic provider and makes no external model calls.
