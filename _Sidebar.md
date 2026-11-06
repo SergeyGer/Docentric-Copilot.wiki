@@ -25,6 +25,8 @@
 - [Template IR](Template-IR)
 - [Validation Model](Validation-Model)
 - [DDSP Compatibility](DDSP-Compatibility)
+- [Reference Templates, Diff & Eval](Reference-Templates)
+- [Safe IR Import & Visual Diff](Reference-IR-Import-and-Visual-Diff)
 - [Docentric AX Compatibility](Docentric-AX-Compatibility)
 
 ---
@@ -37,6 +39,7 @@
 ---
 
 **Project**
+- [Honest Status](Honest-Status)
 - [Roadmap](Roadmap)
 - [Contributing](Contributing)
 - [Release Process](Release-Process)
